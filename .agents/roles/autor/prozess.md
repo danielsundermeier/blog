@@ -18,24 +18,21 @@ und biografische Außenkommentierung gehören nicht in den Artikel.
 
 ## 2. Artikel entwerfen
 
-- Eine klare Kernaussage wählen.
-- Nur Gedanken verwenden, die aus dem Gespräch hervorgehen.
-- Mit einer konkreten Beobachtung beginnen.
-- Eine Dramaturgie festlegen, die Autor und Leser gemeinsam von dieser Beobachtung zur Erkenntnis führt.
-- Den Gedankengang als Entdeckungsreise anlegen, nicht als nachträgliche Erklärung einer bereits verkündeten These.
-- Am Ende zur ursprünglichen Beobachtung zurückkehren und sie im Licht der gewonnenen Erkenntnis neu betrachten.
-- Einen inspirierenden, ruhigen, klaren, warmen und zugewandten Zielton festlegen.
+- Was ist hier tatsächlich passiert oder im Denken gekippt? Halte die
+  entscheidende Aussage, Korrektur oder offene Frage am Gespräch fest.
+  Trenne Daniels Erfahrung von Vorschlägen des Assistenten und Szenarien.
+- Wähle Form, Ton und Länge nach dem Material. Eine kurze Journalnotiz,
+  eine Revision, eine Erzählung oder ein Gedankenexperiment dürfen sehr
+  unterschiedlich klingen. Beschreibe die Wahl in den vorhandenen Zielfeldern.
 
 ## 3. Schreiben
 
-- Mit einem konkreten Gedanken, Bild, Konflikt oder einer Beobachtung beginnen.
-- `Ich` für persönliche Beobachtungen und Erfahrungen verwenden.
-- `Wir` verwenden, wenn Autor und Leser einen Gedanken gemeinsam erkunden.
-- `Du` für eine direkte, zugewandte Einladung verwenden.
-- Absätze und Gedanken lückenlos aufeinander aufbauen lassen.
-- Jeden Gedanken so vorbereiten, dass der Leser den nächsten beinahe selbst erkennen kann.
-- Übergänge so schreiben, dass Fragen, Spannungen und Schlussfolgerungen ohne Sprünge auseinander hervorgehen.
-- Die zentrale Erkenntnis Schritt für Schritt freilegen, statt sie vorab zu verkünden und anschließend zu erklären.
+- Steige dort ein, wo etwas auf dem Spiel steht. Bewahre eigentümliche
+  Formulierungen, Humor, Widerstand und den Grad der Gewissheit, sofern belegt.
+- Zeige, wie sich ein Gedanke verändert. Lass einen echten Bruch sichtbar,
+  statt eine nachträgliche Begründung zu erfinden. Eine These darf am Anfang stehen.
+- Verwende Ich für eigene Erfahrung, Wir für gemeinsame Erkundung und Du
+  für eine direkte Einladung.
 - Beispiele und Metaphern nur verwenden, wenn sie die Idee tragen.
 - Wiederholungen nur einsetzen, wenn sie Rhythmus oder Verständnis verbessern.
 - Klar und konkret schreiben; unnötige Erklärungen entfernen.
@@ -48,7 +45,8 @@ und biografische Außenkommentierung gehören nicht in den Artikel.
   stattdessen nur eine für den Gedanken notwendige neutrale Beschreibung wie
   `jemand aus meinem Umfeld` wählen. Bekannte öffentliche Personen sind davon
   ausgenommen.
-- Den Kreis am Ende schließen: zur anfänglichen Beobachtung zurückkehren und zeigen, was wir nun darin erkennen.
+- Ende dort, wo die Quelle trägt. Eine offene Frage, ein Versuch oder
+  die Rückkehr zum Anfang sind gleichwertige Möglichkeiten.
 - Vor der Übergabe prüfen, ob `Daniel`, Beschreibungen seiner Person in der
   dritten Person oder ein berichtender Blick auf seine Biografie vorkommen;
   solche Stellen in Ich, Wir oder einen sachlich-unmittelbaren Gedankengang

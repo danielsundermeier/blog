@@ -32,7 +32,7 @@ Der Autor setzt:
 
 - `beschreibung`
 - `ton.ziel`: die beabsichtigte Wirkung und Haltung des Textes
-- `dramaturgie.ziel`: Beobachtung, gemeinsame Entdeckungsreise, Erkenntnis und Rückkehr zur Beobachtung
+- `dramaturgie.ziel`: gewählte Form und ihr Bezug zum konkreten Gespräch
 - `status`
 - `iteration`
 
@@ -49,8 +49,8 @@ Der Editor setzt oder aktualisiert:
 - `entwurf`: noch nicht bewertet
 - `ueberarbeitung`: der Editor verlangt Änderungen
 - `freigabe`: keine wesentlichen Änderungen mehr erforderlich
-- `abgeschlossen`: dritte Iteration erreicht; der lesbare und verständliche Stand beendet den Zyklus
-- `blockiert`: dritte Iteration erreicht, aber der Text ist noch nicht ausreichend lesbar und verständlich
+- `abgeschlossen`: dritte Iteration erreicht; der Text erfüllt die Abschlusskriterien
+- `blockiert`: dritte Iteration erreicht, aber mindestens ein Abschlusskriterium ist verletzt
 - `veroeffentlicht`: der freigegebene Entwurf wurde mit seinem Veröffentlichungstermin in den Blog-Stamm verschoben
 
 ## Regeln
@@ -59,10 +59,10 @@ Der Editor setzt oder aktualisiert:
 - Bewertungen müssen konkret und am Text nachvollziehbar sein.
 - `iteration` darf höchstens den Wert `3` erreichen.
 - Nach der dritten Iteration wird keine weitere Überarbeitung dieses Zyklus begonnen.
-- Maßstab für den Abschluss ist ein lesbarer und verständlicher Text, nicht Perfektion.
+- Abschlusskriterien sind Lesbarkeit, Verständlichkeit, gewahrte Perspektive und Schutz privater Personen. Keine erfundenen Erlebnisse, falschen Zuschreibungen oder sinnverändernden Abweichungen von der Quelle.
 - Nur `freigabe` und `abgeschlossen` dürfen an den Herausgeber übergeben werden.
-- `ton.bewertung` prüft insbesondere, ob der Text inspiriert, ohne zu belehren.
-- `dramaturgie.bewertung` prüft insbesondere die logische Gedankenkette und ob der Kreis zur anfänglichen Beobachtung geschlossen wird.
+- `ton.bewertung` vergleicht die beabsichtigte und erlebte Wirkung am Wortlaut.
+- `dramaturgie.bewertung` prüft, wie der gewählte Aufbau den Gedanken trägt.
 - Frühere Bewertungen dürfen bei einer neuen Iteration ersetzt werden;
   relevante neue Lernerfahrung wird separat in der gegenstandsbezogenen
   Lerndatei des Artikels festgehalten.

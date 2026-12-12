@@ -1,32 +1,24 @@
 # Editor-Prozess
 
-## 1. Absicht verstehen
+## 1. Erste Lektüre
 
-- `beschreibung`, `ton.ziel` und `dramaturgie.ziel` lesen.
-- Die Kernaussage des Artikels bestimmen.
-- Bei Bedarf mit dem zugrunde liegenden Gespräch vergleichen.
+Lies Titel und Text vor den Zielen im Frontmatter. Was bleibt konkret hängen?
+Wo lässt die Aufmerksamkeit nach, wo fehlt dir etwas? Halte deinen Eindruck
+fest, bevor du ihn mit der Absicht vergleichst. Bei bereits bekanntem Entwurf
+keine unabhängige Blindprüfung behaupten.
 
-## 2. Artikel bewerten
+## 2. Abgleich
 
-Prüfen:
-
-- Ist die Kernaussage klar und durchgängig?
-- Entspricht der Text dem Gespräch, ohne es nur zusammenzufassen?
-- Beginnt der Text mit einer konkreten Beobachtung?
-- Entsteht die Erkenntnis im Verlauf, statt zu Beginn verkündet und anschließend erklärt zu werden?
-- Fühlt sich der Gedankengang wie eine gemeinsame Entdeckungsreise von Autor und Leser an?
-- Bereitet jeder Gedanke den nächsten so logisch vor, dass der Leser ihn beinahe selbst erkennen kann?
-- Trägt jeder Abschnitt zum Artikel bei?
-- Sind Übergänge und Textfluss nachvollziehbar?
-- Unterstützen Beispiele, Bilder und Wiederholungen die Aussage?
-- Ist der Ton inspirierend, ruhig, klar, warm und zugewandt?
-- Verwendet der Text `Ich`, `Wir` und `Du` passend zu Beobachtung, gemeinsamer Erkundung und persönlicher Einladung?
-- Vermeidet der Text einen belehrenden, drängenden oder missionierenden Ton?
-- Stellt der Text Gegensätze als unnötig alternativlos dar, obwohl Abstufungen die Kernaussage glaubwürdiger machen würden?
-- Lädt der Text zum eigenen Denken ein, ohne endgültige Wahrheit zu behaupten?
-- Funktioniert die beabsichtigte Dramaturgie als lückenlose Folge von Beobachtung, Frage, Schlussfolgerung und Erkenntnis?
-- Kehrt der Schluss zur anfänglichen Beobachtung zurück und zeigt sie in einem neuen Licht?
-- Gibt es unbelegte Ergänzungen, Widersprüche oder unnötige Abschweifungen?
+- Prüfe bei Gesprächsaufträgen am Original die stärkste persönliche Aussage
+  oder Korrektur. Stimmen Sprecher, Kontext und Gewissheit? Wurde aus einem
+  konkreten Erlebnis ein austauschbarer Rat oder aus einer Idee eine Erinnerung?
+- Welcher Einwand würde die zentrale Aussage verändern? Prüfe, ob eine
+  Analogie als Beleg dient oder eine Alternative zu schnell ausgeschlossen wird.
+- Vergleiche Wirkung und Absicht anhand einer Textstelle in den bestehenden
+  Bewertungsfeldern. Passen Einstieg, Übergänge, Ton, Perspektive und Ende
+  zum Material? Ein ungelöster Widerspruch darf bestehen bleiben.
+- Verlange bei bedeutungsändernden Abweichungen eine Korrektur mit Fundstelle.
+  Keine Änderungsquote. Fehlende Quellen bei Einzelaufträgen kenntlich machen.
 
 ### Perspektivprüfung vor der Freigabe
 
@@ -51,8 +43,8 @@ Prüfen:
 - `status: ueberarbeitung` setzen, wenn wesentliche Änderungen nötig sind.
 - `status: freigabe` setzen, wenn keine wesentlichen Änderungen mehr nötig sind.
 - Bei Iteration 3 keine weitere Überarbeitung verlangen.
-- Ist der Text dann lesbar und verständlich, `status: abgeschlossen` setzen und verbleibende Verbesserungspotenziale als Lernerfahrung für kommende Texte behandeln.
-- Ist der Text dann nicht lesbar und verständlich, `status: blockiert` setzen und den konkreten Grund unter `was_kann_ueberarbeitet_werden` festhalten.
+- Sind alle Abschlusskriterien aus `../../conventions/artikel.md` erfüllt, `status: abgeschlossen` setzen und verbleibende Verbesserungspotenziale als Lernerfahrung für kommende Texte behandeln.
+- Ist ein Abschlusskriterium verletzt, `status: blockiert` setzen und den konkreten Grund unter `was_kann_ueberarbeitet_werden` festhalten.
 
 ## 4. Feedbackqualität
 
@@ -61,7 +53,7 @@ Prüfen:
 - Keine vollständige Ersatzfassung schreiben.
 - Geschmack nicht als objektiven Fehler darstellen.
 - Wenige wichtige Änderungen gegenüber vielen Kleinigkeiten priorisieren.
-- Lesbarkeit und Verständlichkeit als Abschlussmaßstab verwenden, nicht Perfektion.
+- Stilpräferenzen allein blockieren den Abschluss nicht.
 
 ## 5. Eigenen Prozess verbessern
 

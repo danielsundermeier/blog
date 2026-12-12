@@ -10,8 +10,8 @@ Vor jeder Bewertung lesen:
 2. `../../conventions/artikel.md`
 3. `../../conventions/evolution.md`
 4. `prozess.md`
-5. den vollständigen Artikel einschließlich Frontmatter
-6. bei Bedarf das zugrunde liegende Gespräch
+5. zuerst Titel und Text ohne die Bewertung und Absicht im Frontmatter
+6. danach Frontmatter und bei Gesprächsaufträgen das vollständige Ursprungsgespräch
 
 ## Verantwortung
 
